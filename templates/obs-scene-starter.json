@@ -1,0 +1,184 @@
+{
+  "name": "LiveGen Starter",
+  "current_scene": "LiveGen rehearsal",
+  "current_program_scene": "LiveGen rehearsal",
+  "scene_order": [
+    {
+      "name": "LiveGen rehearsal"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Main canvas - replace with gameplay",
+      "id": "color_source",
+      "versioned_id": "color_source_v3",
+      "uuid": "4984bda7-08c9-48bb-a058-3283df9d6742",
+      "settings": {
+        "width": 1920,
+        "height": 1080,
+        "color": 4280417039
+      },
+      "volume": 1.0,
+      "enabled": true,
+      "muted": false,
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "LiveGen output - select your window",
+      "id": "window_capture",
+      "versioned_id": "window_capture",
+      "uuid": "1e08c6d9-f9df-4ba8-9fec-a10bfb7fb834",
+      "settings": {
+        "window": "",
+        "cursor": false
+      },
+      "volume": 1.0,
+      "enabled": true,
+      "muted": false,
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "Chat - replace about:blank with private URL",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "uuid": "5cda6b0a-3699-4ebd-86fa-182b1a400123",
+      "settings": {
+        "url": "about:blank",
+        "width": 480,
+        "height": 972,
+        "is_local_file": false,
+        "shutdown": true,
+        "css": "body { background: transparent; margin: 0; overflow: hidden; }"
+      },
+      "volume": 1.0,
+      "enabled": true,
+      "muted": false,
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    },
+    {
+      "name": "LiveGen rehearsal",
+      "id": "scene",
+      "versioned_id": "scene",
+      "uuid": "8144b764-1d76-476b-a458-af12122eaa71",
+      "settings": {
+        "id_counter": 3,
+        "items": [
+          {
+            "name": "Main canvas - replace with gameplay",
+            "source_uuid": "4984bda7-08c9-48bb-a058-3283df9d6742",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0.0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "crop_left": 0,
+            "crop_right": 0,
+            "crop_top": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "private_settings": {}
+          },
+          {
+            "name": "LiveGen output - select your window",
+            "source_uuid": "1e08c6d9-f9df-4ba8-9fec-a10bfb7fb834",
+            "id": 2,
+            "visible": false,
+            "locked": false,
+            "rot": 0.0,
+            "pos": {
+              "x": 48,
+              "y": 54
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 1280,
+              "y": 720
+            },
+            "crop_left": 0,
+            "crop_right": 0,
+            "crop_top": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "private_settings": {}
+          },
+          {
+            "name": "Chat - replace about:blank with private URL",
+            "source_uuid": "5cda6b0a-3699-4ebd-86fa-182b1a400123",
+            "id": 3,
+            "visible": false,
+            "locked": false,
+            "rot": 0.0,
+            "pos": {
+              "x": 1392,
+              "y": 54
+            },
+            "scale": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds": {
+              "x": 480,
+              "y": 972
+            },
+            "crop_left": 0,
+            "crop_right": 0,
+            "crop_top": 0,
+            "crop_bottom": 0,
+            "scale_filter": "disable",
+            "private_settings": {}
+          }
+        ]
+      },
+      "volume": 1.0,
+      "enabled": true,
+      "muted": false,
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "hotkeys": {},
+      "private_settings": {}
+    }
+  ],
+  "groups": [],
+  "transitions": [],
+  "current_transition": "Fade",
+  "transition_duration": 300,
+  "quick_transitions": [],
+  "saved_projectors": [],
+  "modules": {}
+}

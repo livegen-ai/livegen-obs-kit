@@ -1,0 +1,21 @@
+theme,keyword,command,mode,reference,cue,duration_seconds,cooldown_seconds,twitch_points,twitch_bits,kicks,youtube
+Comedy,toast,!look toast,Face Swap,A talking slice of toast with jam eyebrows,First failed jump,15,60,500,100,50,Chat vote
+Comedy,socks,!look socks,Outfit Swap,A suit sewn from mismatched striped socks,Wardrobe vote,15,60,500,100,50,Chat vote
+Comedy,pickle,!look pickle,Face Swap,A pickle detective with a tiny monocle,Chat spots a clue,15,60,500,100,50,Chat vote
+Comedy,duck,!look duck,Style Morph,A rubber duck hosting a pond news desk,Breaking news,15,60,500,100,50,Chat vote
+Anime,cloud,!look cloud,Style Morph,A sky courier above watercolor islands,New map,15,60,500,100,50,Chat vote
+Anime,dojo,!look dojo,Outfit Swap,A teal training jacket with embroidered waves,Boss countdown,15,60,500,100,50,Chat vote
+Anime,fox,!look fox,Face Swap,An original fox spirit in paper cutout layers,Stealth win,15,60,500,100,50,Chat vote
+Anime,ramen,!look ramen,Style Morph,A noodle chef at a lantern-lit stall,Snack break,15,60,500,100,50,Chat vote
+Cyberpunk,visor,!look visor,Outfit Swap,Reflective streetwear with electric blue piping,Speed run,15,60,500,100,50,Chat vote
+Cyberpunk,bot,!look bot,Face Swap,A chrome service robot with pixel eyes,Robot voice round,15,60,500,100,50,Chat vote
+Cyberpunk,metro,!look metro,Style Morph,A midnight conductor in a neon train car,Next match,15,60,500,100,50,Chat vote
+Cyberpunk,glitch,!look glitch,Style Morph,A holographic DJ in a rainy arcade,Combo streak,15,60,500,100,50,Chat vote
+Retro,disco,!look disco,Outfit Swap,A mirror-tile jacket with flared sleeves,Dance break,15,60,500,100,50,Chat vote
+Retro,pixel,!look pixel,Style Morph,A tiny pixel ranger in a side-scrolling forest,Checkpoint,15,60,500,100,50,Chat vote
+Retro,noir,!look noir,Style Morph,A monochrome sleuth in a smoky office,Mystery vote,15,60,500,100,50,Chat vote
+Retro,vhs,!look vhs,Outfit Swap,A pastel windbreaker with geometric stripes,Throwback story,15,60,500,100,50,Chat vote
+Holiday,snow,!look snow,Face Swap,A smiling snow globe with a carrot nose,Winter greeting,15,60,500,100,50,Chat vote
+Holiday,pumpkin,!look pumpkin,Face Swap,A friendly lantern with star-shaped eyes,Spooky moment,15,60,500,100,50,Chat vote
+Holiday,confetti,!look confetti,Style Morph,A parade leader on a confetti-covered balcony,Community milestone,15,60,500,100,50,Chat vote
+Holiday,lantern,!look lantern,Outfit Swap,A crimson festival coat with gold cloud trim,Closing celebration,15,60,500,100,50,Chat vote
